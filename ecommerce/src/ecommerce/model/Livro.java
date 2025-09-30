@@ -1,6 +1,6 @@
 package ecommerce.model;
 
-public abstract class Produto {
+public abstract class Livro {
 
 	//Atributos da Classe
 		
@@ -10,7 +10,7 @@ public abstract class Produto {
     private int tipo;
     private int quantidade;
     
-	public Produto(int id, String nome, float preco, int tipo, int quantidade) {
+	public Livro(int id, String nome, float preco, int tipo, int quantidade) {
 		this.id = id;
 		this.nome = nome;
 		this.preco = preco;
@@ -42,11 +42,11 @@ public abstract class Produto {
 		this.preco = preco;
 	}
 
-	public int gettipo() {
+	public int getTipo() {
 		return tipo;
 	}
 
-	public void settipo(int tipo) {
+	public void setTipo(int tipo) {
 		this.tipo = tipo;
 	}
 
@@ -69,10 +69,10 @@ public abstract class Produto {
         }
 
         System.out.println("------------------------------------------------------------");
-    	System.out.println("Dados do Produto:");
+    	System.out.println("Dados do Livro:");
     	System.out.println("------------------------------------------------------------");
         System.out.printf("ID: %d%n", this.id);
-        System.out.printf("Produto: %s%n", this.nome);
+        System.out.printf("Livro: %s%n", this.nome);
         System.out.printf("Preço: R$ %.2f%n", this.preco);
         System.out.printf("Categoria: %s%n", tipo);
         System.out.printf("Quantidade em estoque: %d%n", this.quantidade);

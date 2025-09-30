@@ -1,6 +1,6 @@
 package ecommerce.model;
 
-public class LivrosNacionais extends Produto {
+public class LivrosNacionais extends Livro {
 
 	private String autor;
 	
