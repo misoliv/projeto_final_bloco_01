@@ -3,6 +3,8 @@ package ecommerce;
 import java.util.InputMismatchException;
 import java.util.Scanner;
 
+import ecommerce.model.LivrosNacionais;
+import ecommerce.model.LivrosImportados;
 import ecommerce.util.Cores;
 
 public class Menu {
@@ -12,8 +14,13 @@ public class Menu {
     public static void main(String[] args) {
 
         int opcao;
-
-
+        
+        LivrosNacionais l1 = new LivrosNacionais(1, "A República", 85.50f, 1, 75, "Platão");
+        l1.visualizar();		
+        		
+        LivrosImportados b2 = new LivrosImportados(2, "Meditations - Marcus Aurelius", 125.80f, 2, 28, "EUA");		
+        b2.visualizar();
+        		
         while (true) {
 
         System.out.println(Cores.TEXT_CYAN + Cores.ANSI_BLACK_BACKGROUND             );
@@ -21,7 +28,7 @@ public class Menu {
         System.out.println(" ║                                                   ║  ");
         System.out.println(" ║         *** Livraria Filosófica ***               ║  ");                         
         System.out.println(" ║                                                   ║  ");
-        System.out.println(" ║      1 - Cadastrar Produto                        ║  ");
+        System.out.println(" ║      1 - Cadastrar Livros                         ║  ");
         System.out.println(" ║      2 - Listar todos os produtos                 ║  ");
         System.out.println(" ║      3 - Consultar ID Produto                     ║  ");
         System.out.println(" ║      4 - Atualizar Dados do Produto               ║  ");
@@ -107,6 +114,7 @@ public class Menu {
         leia.nextLine();
     }
 
+    
 }
 
 
